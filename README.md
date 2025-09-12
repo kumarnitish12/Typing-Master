@@ -1,8 +1,31 @@
-# React + Vite
+# Typing Master
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Typing Master is a simple web-based typing game that helps you practice and improve your typing speed and accuracy. Built with **React + Vite**, it provides real-time feedback with a clean and responsive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+
+- ⌨️ Real-time typing challenge  
+- 📊 Track WPM (Words Per Minute), accuracy, and mistakes  
+- 🕒 Timer-based typing test  
+- 📱 Responsive and user-friendly design  
+- 🔄 Random words/sentences every round  
+
+---
+
+## 🛠️ Tech Stack
+
+- **React** (Frontend)  
+- **Vite** (Build Tool)  
+- **JavaScript, HTML, CSS**  
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kumarnitish12/Typing-Master.git
+cd Typing-Master
